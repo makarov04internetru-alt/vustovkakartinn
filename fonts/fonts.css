@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'StratosSkyeng';
+    src: url('fonts/stratosskyengweb-regular.woff2') format('woff2'),
+         url('fonts/stratosskyengweb-regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'StratosSkyeng';
+    src: url('fonts/stratosskyengweb-medium.woff2') format('woff2'),
+         url('fonts/stratosskyengweb-medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'StratosSkyeng';
+    src: url('fonts/stratosskyengweb-bold.woff2') format('woff2'),
+         url('fonts/stratosskyengweb-bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+}
